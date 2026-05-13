@@ -2,7 +2,7 @@ import { View } from 'react-native';
 import { useLocalSearchParams } from 'expo-router';
 import { PageHeader } from '@/components/PageHeader';
 import { Button } from '@/components/Button';
-import CurrencyInput from 'react-native-currency-input';
+import { CurrencyInput } from '@/components/CurrencyInput';
 import Input from '@/components/Input';
 import { TransactionType } from '@/components/TransactionType';
 import { TransactionTypes } from '@/utils/transaction-types';

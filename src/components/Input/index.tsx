@@ -6,6 +6,7 @@ type Props = TextInputProps & {
     label: string
 }
 
+
 export default function Input({ label, ...rest }: Props) {
     return (
         <View style={styles.container}>
